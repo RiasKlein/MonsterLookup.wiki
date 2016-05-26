@@ -1,0 +1,7 @@
+## What is MonsterLookup?
+
+MonsterLookup is designed to assist D&D Dungeon Masters (DM) in the campaign creation and playing process. DMs can use the MonsterLookup launcher to search for information on D&D creatures instantly. The information is displayed in a browser tab in a format that looks like it came straight out of the **Monster Manual**. If a DM want to create unique characters or new creatures, they can add them to MonsterLookup.  
+
+Any DM who has thrown a large monster encounter at their players will know that it becomes difficult to manage all of the stats and attacks of the individual monsters involved; this is, of course, assuming that the DM is not spamming 10 of the same creature for the encounter and that the DM didn't spend a great deal of time beforehand to write down all the information for all the monsters involved in an encounter. Monsters being too far apart in the **Monster Manual** or it taking too much time to copy monster information for encounters may prevent some DMs from applying their full imagination in their campaigns and those should not result in a less epic journey for the players. 
+
+Dungeon Masters, you no longer have to limit your monster encounters to creatures that you've taken the time to write down all the information for (whether it's on physical or digital mediums) or to creatures that are close together in the **Monster Manual**. Give the players the ideal campaign experience (with less effort)!
